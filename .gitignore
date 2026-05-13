@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+*.session
+*.session-journal
+
+db.sqlite
+debug.json
+response.json
+
+config.yaml
+.env
